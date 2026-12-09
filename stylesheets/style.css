@@ -1,0 +1,67 @@
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background-color: #f5f5f5 !important;
+}
+.main-header {
+  width: 100vw;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #ffffff;
+  /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+  width: 80%;
+  margin: 0 auto;
+}
+.nav-menu {
+  display: flex;
+  gap: 15px;
+}
+.nav-menu a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+.header-container .logo-container img {
+  height: 50px;
+}
+.nav-menu ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.my-portal a {
+  color: #ffffff;
+  background-color: #007bff;
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+/* responsive header */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+    align-items: center;
+  }
+  .nav-menu {
+    margin-top: 10px;
+  }
+  .nav-menu a {
+    font-size: 0.9rem;
+  }
+  .my-portal a {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+}
