@@ -6,15 +6,16 @@ body {
 }
 .main-header {
   width: 100vw;
+  /* background-color: #ffffff; */
   background-color: #ffffff;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
 }
 .header-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
-  background-color: #ffffff;
   /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
   width: 80%;
   margin: 0 auto;
@@ -64,4 +65,46 @@ body {
     padding: 8px 12px;
     font-size: 0.9rem;
   }
+}
+.big-hero {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNwReHtMkRXWcIPSQkYRh3XQQo-wyftS38ky8gtnb8hYujcj5fV89zR24x&s=10");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: overlay;
+}
+/* main hero section styles */
+.big-hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  padding: 20px;
+}
+.big-hero-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #faf6f6;
+  margin-bottom: 20px;
+}
+.big-hero-text {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+.big-hero-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #748eaa;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
 }
