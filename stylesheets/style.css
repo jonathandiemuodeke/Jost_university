@@ -67,10 +67,11 @@ body {
   }
 }
 .big-hero {
+  width: 100vw;
   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNwReHtMkRXWcIPSQkYRh3XQQo-wyftS38ky8gtnb8hYujcj5fV89zR24x&s=10");
   background-size: cover;
   background-position: center;
-  height: 100vh;
+  height: 80vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -87,7 +88,6 @@ body {
   align-items: center;
   text-align: center;
   height: 100%;
-  padding: 20px;
 }
 .big-hero-heading {
   font-size: 2.5rem;
@@ -101,10 +101,33 @@ body {
   margin-bottom: 30px;
 }
 .big-hero-btn {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #748eaa;
-  color: #ffffff;
   text-decoration: none;
+  color: #ffffff;
+  background-color: #01162c;
+  padding: 10px 20px;
   border-radius: 4px;
+  border: 1px solid #ffffff;
+  border-left: none;
+  border-top: none;
+}
+.big-hero-btn:hover {
+  background-color: #ffffff;
+  color: #01162c;
+  transition: all 0.3s ease-in-out;
+  border: none;
+}
+@media (max-width: 768px) {
+  .big-hero-container {
+    width: 80%;
+  }
+  .big-hero-heading {
+    font-size: 2rem;
+  }
+  .big-hero-text {
+    font-size: 1rem;
+  }
+  .big-hero-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
 }
