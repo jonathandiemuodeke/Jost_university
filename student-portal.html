@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portal | Jonathan School of Technology</title>
+    <link rel="stylesheet" href="./stylesheets/style.css" />
+    <link rel="stylesheet" href="./stylesheets/portal.css" />
+  </head>
+  <body>
+    <!-- My header Section Starts here -->
+    <header class="main-header">
+      <div class="header-container">
+        <div class="logo-container">
+          <a href="./index.html">
+            <img src="./assets/logo.webp" alt="jost-university-logo" />
+          </a>
+        </div>
+        <!-- nav items -->
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="#fees">Fees</a></li>
+            <li><a href="#registration">Registration</a></li>
+            <li class="my-portal">
+              <a href="./student-portal.html">My Portal</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- My header Section Ends here -->
+    <!-- ************** -->
+    <!-- ************** -->
+    <!-- ************** -->
+    <!-- Portal layout starts here -->
+    <div class="portal-layout">
+      <!-- Sidebar starts here -->
+      <aside class="portal-sidebar">
+        <div class="portal-sidebar-profile">
+          <img
+            src="https://via.placeholder.com/80"
+            alt="student-avatar"
+            class="portal-avatar"
+          />
+          <h3 class="portal-student-name">John Doe</h3>
+          <p class="portal-student-id">JOST/CSC/2024/001</p>
+        </div>
+        <nav class="portal-sidebar-nav" aria-label="Portal navigation">
+          <ul>
+            <li class="active"><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#profile">My Profile</a></li>
+            <li><a href="#registration">Course Registration</a></li>
+            <li><a href="#timetable">Timetable</a></li>
+            <li><a href="#assignments">Assignments</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#fees">Fees &amp; Payments</a></li>
+            <li><a href="#library">Library</a></li>
+            <li><a href="#hostel">Hostel</a></li>
+            <li><a href="#complaints">Complaints</a></li>
+            <li><a href="#settings">Settings</a></li>
+          </ul>
+        </nav>
+        <a href="./index.html" class="portal-logout-btn">Log Out</a>
+      </aside>
+      <!-- Sidebar ends here -->
+      <!-- ************** -->
+      <!-- ************** -->
+      <!-- My main section starts here -->
+      <main class="portal-main">
+        <!-- Dashboard starts here -->
+        <section id="dashboard" class="portal-section dashboard">
+          <div class="portal-section-header">
+            <h1>Welcome back, John</h1>
+            <p>2026/2027 Academic Session &middot; First Semester</p>
+          </div>
+
+          <!-- quick stats -->
+          <div class="dashboard-stats">
+            <article class="stat-card">
+              <h4>Current CGPA</h4>
+              <p class="stat-value">4.32</p>
+            </article>
+            <article class="stat-card">
+              <h4>Registered Courses</h4>
+              <p class="stat-value">8</p>
+            </article>
+            <article class="stat-card">
+              <h4>Pending Assignments</h4>
+              <p class="stat-value">3</p>
+            </article>
+            <article class="stat-card">
+              <h4>Outstanding Fees</h4>
+              <p class="stat-value">&#8358;0.00</p>
+            </article>
+          </div>
+
+          <!-- announcements & upcoming -->
+          <div class="dashboard-panels">
+            <article class="dashboard-panel announcements">
+              <h3>Announcements</h3>
+              <ul>
+                <li>
+                  <time datetime="2026-12-15">15 Dec 2026</time>
+                  <p>Christmas break begins Thursday 15th December 2026.</p>
+                </li>
+                <li>
+                  <time datetime="2026-12-10">10 Dec 2026</time>
+                  <p>Second semester course registration opens 5th January.</p>
+                </li>
+              </ul>
+            </article>
+            <article class="dashboard-panel upcoming">
+              <h3>Upcoming Deadlines</h3>
+              <ul>
+                <li>
+                  <span class="upcoming-title"
+                    >CSC 301 &ndash; Assignment 2</span
+                  >
+                  <time datetime="2026-12-18">18 Dec 2026</time>
+                </li>
+                <li>
+                  <span class="upcoming-title">School fees payment</span>
+                  <time datetime="2027-01-10">10 Jan 2027</time>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+        <!-- Dashboard ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Profile starts here -->
+        <section id="profile" class="portal-section profile">
+          <div class="portal-section-header">
+            <h2>My Profile</h2>
+          </div>
+          <div class="profile-container">
+            <dl class="profile-details">
+              <div>
+                <dt>Full Name</dt>
+                <dd>John Doe</dd>
+              </div>
+              <div>
+                <dt>Matric Number</dt>
+                <dd>JOST/CSC/2024/001</dd>
+              </div>
+              <div>
+                <dt>Faculty</dt>
+                <dd>Computing</dd>
+              </div>
+              <div>
+                <dt>Department</dt>
+                <dd>Computer Science</dd>
+              </div>
+              <div>
+                <dt>Level</dt>
+                <dd>300</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>john.doe@jost.edu</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd>+234 800 000 0000</dd>
+              </div>
+              <div>
+                <dt>Academic Advisor</dt>
+                <dd>Dr. Emily Johnson</dd>
+              </div>
+            </dl>
+            <a href="#settings" class="portal-btn">Edit Profile</a>
+          </div>
+        </section>
+        <!-- Profile ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Course Registration starts here -->
+        <section id="registration" class="portal-section registration">
+          <div class="portal-section-header">
+            <h2>Course Registration</h2>
+            <p>Minimum 15 units, maximum 24 units per semester.</p>
+          </div>
+          <form class="registration-form" action="#" method="post">
+            <div class="registration-filters">
+              <label for="reg-session">Session</label>
+              <select id="reg-session" name="session">
+                <option value="2026-2027">2026/2027</option>
+              </select>
+              <label for="reg-semester">Semester</label>
+              <select id="reg-semester" name="semester">
+                <option value="first">First</option>
+                <option value="second">Second</option>
+              </select>
+            </div>
+            <div class="table-wrapper">
+              <table class="portal-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Select</th>
+                    <th scope="col">Code</th>
+                    <th scope="col">Course Title</th>
+                    <th scope="col">Units</th>
+                    <th scope="col">Type</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <input
+                        type="checkbox"
+                        name="courses"
+                        value="CSC301"
+                        checked
+                      />
+                    </td>
+                    <td>CSC 301</td>
+                    <td>Data Structures &amp; Algorithms</td>
+                    <td>3</td>
+                    <td>Core</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input
+                        type="checkbox"
+                        name="courses"
+                        value="CSC303"
+                        checked
+                      />
+                    </td>
+                    <td>CSC 303</td>
+                    <td>Operating Systems</td>
+                    <td>3</td>
+                    <td>Core</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input type="checkbox" name="courses" value="CSC305" />
+                    </td>
+                    <td>CSC 305</td>
+                    <td>Introduction to Artificial Intelligence</td>
+                    <td>3</td>
+                    <td>Elective</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input type="checkbox" name="courses" value="MTH301" />
+                    </td>
+                    <td>MTH 301</td>
+                    <td>Numerical Methods</td>
+                    <td>2</td>
+                    <td>Elective</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input type="checkbox" name="courses" value="CSC307" />
+                    </td>
+                    <td>CSC 307</td>
+                    <td>Database Management Systems</td>
+                    <td>3</td>
+                    <td>Core</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input type="checkbox" name="courses" value="CSC309" />
+                    </td>
+                    <td>CSC 309</td>
+                    <td>Computer Networks</td>
+                    <td>3</td>
+                    <td>Core</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <input type="checkbox" name="courses" value="GST301" />
+                    </td>
+                    <td>GST 301</td>
+                    <td>Entrepreneurship Studies</td>
+                    <td>2</td>
+                    <td>General</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="3">Total Units Selected</td>
+                    <td colspan="2" class="total-units">6</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="portal-btn">Register Courses</button>
+              <button type="button" class="portal-btn portal-btn-outline">
+                Print Course Form
+              </button>
+            </div>
+          </form>
+        </section>
+        <!-- Course Registration ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Timetable starts here -->
+        <section id="timetable" class="portal-section timetable">
+          <div class="portal-section-header">
+            <h2>Lecture Timetable</h2>
+          </div>
+          <div class="table-wrapper">
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th scope="col">Time</th>
+                  <th scope="col">Monday</th>
+                  <th scope="col">Tuesday</th>
+                  <th scope="col">Wednesday</th>
+                  <th scope="col">Thursday</th>
+                  <th scope="col">Friday</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">8:00 &ndash; 10:00</th>
+                  <td>CSC 301</td>
+                  <td>&mdash;</td>
+                  <td>CSC 303</td>
+                  <td>&mdash;</td>
+                  <td>CSC 305</td>
+                </tr>
+                <tr>
+                  <th scope="row">10:00 &ndash; 12:00</th>
+                  <td>MTH 301</td>
+                  <td>CSC 303</td>
+                  <td>&mdash;</td>
+                  <td>CSC 301</td>
+                  <td>&mdash;</td>
+                </tr>
+                <tr>
+                  <th scope="row">1:00 &ndash; 3:00</th>
+                  <td>&mdash;</td>
+                  <td>CSC 305 Lab</td>
+                  <td>MTH 301</td>
+                  <td>&mdash;</td>
+                  <td>&mdash;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <!-- Timetable ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Assignments starts here -->
+        <section id="assignments" class="portal-section assignments">
+          <div class="portal-section-header">
+            <h2>Assignments</h2>
+          </div>
+          <ul class="assignment-list">
+            <li class="assignment-item pending">
+              <div class="assignment-info">
+                <h4>CSC 301 &ndash; Assignment 2: Binary Trees</h4>
+                <p>Due: <time datetime="2026-12-18">18 Dec 2026</time></p>
+              </div>
+              <span class="assignment-status">Pending</span>
+              <form
+                class="assignment-upload"
+                action="#"
+                method="post"
+                enctype="multipart/form-data"
+              >
+                <label for="upload-csc301">Upload file</label>
+                <input type="file" id="upload-csc301" name="assignment" />
+                <button type="submit" class="portal-btn">Submit</button>
+              </form>
+            </li>
+            <li class="assignment-item submitted">
+              <div class="assignment-info">
+                <h4>CSC 303 &ndash; Process Scheduling Report</h4>
+                <p>Submitted: <time datetime="2026-12-02">2 Dec 2026</time></p>
+              </div>
+              <span class="assignment-status">Submitted</span>
+            </li>
+            <li class="assignment-item graded">
+              <div class="assignment-info">
+                <h4>MTH 301 &ndash; Problem Set 1</h4>
+                <p>Score: 18 / 20</p>
+              </div>
+              <span class="assignment-status">Graded</span>
+            </li>
+          </ul>
+        </section>
+        <!-- Assignments ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Results starts here -->
+        <section id="results" class="portal-section results">
+          <div class="portal-section-header">
+            <h2>Results</h2>
+          </div>
+          <form class="results-filter" action="#" method="get">
+            <label for="result-session">Session</label>
+            <select id="result-session" name="session">
+              <option value="2025-2026">2025/2026</option>
+              <option value="2024-2025">2024/2025</option>
+            </select>
+            <label for="result-semester">Semester</label>
+            <select id="result-semester" name="semester">
+              <option value="first">First</option>
+              <option value="second">Second</option>
+            </select>
+            <button type="submit" class="portal-btn">View Result</button>
+          </form>
+          <div class="table-wrapper">
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th scope="col">Code</th>
+                  <th scope="col">Course Title</th>
+                  <th scope="col">Units</th>
+                  <th scope="col">Score</th>
+                  <th scope="col">Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CSC 201</td>
+                  <td>Object Oriented Programming</td>
+                  <td>3</td>
+                  <td>78</td>
+                  <td>A</td>
+                </tr>
+                <tr>
+                  <td>CSC 203</td>
+                  <td>Discrete Structures</td>
+                  <td>3</td>
+                  <td>65</td>
+                  <td>B</td>
+                </tr>
+                <tr>
+                  <td>MTH 201</td>
+                  <td>Linear Algebra</td>
+                  <td>2</td>
+                  <td>71</td>
+                  <td>A</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3">GPA: 4.50</td>
+                  <td colspan="2">CGPA: 4.32</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+          <a href="#" class="portal-btn portal-btn-outline"
+            >Download Transcript</a
+          >
+        </section>
+        <!-- Results ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Fees starts here -->
+        <section id="fees" class="portal-section fees">
+          <div class="portal-section-header">
+            <h2>Fees &amp; Payments</h2>
+          </div>
+          <div class="fees-summary">
+            <article class="stat-card">
+              <h4>Total Fees</h4>
+              <p class="stat-value">&#8358;350,000</p>
+            </article>
+            <article class="stat-card">
+              <h4>Amount Paid</h4>
+              <p class="stat-value">&#8358;350,000</p>
+            </article>
+            <article class="stat-card">
+              <h4>Balance</h4>
+              <p class="stat-value">&#8358;0.00</p>
+            </article>
+          </div>
+          <h3>Payment History</h3>
+          <div class="table-wrapper">
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Description</th>
+                  <th scope="col">Reference</th>
+                  <th scope="col">Amount</th>
+                  <th scope="col">Receipt</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><time datetime="2026-09-12">12 Sep 2026</time></td>
+                  <td>Tuition (1st installment)</td>
+                  <td>JOST-PAY-0091</td>
+                  <td>&#8358;200,000</td>
+                  <td><a href="#">Download</a></td>
+                </tr>
+                <tr>
+                  <td><time datetime="2026-11-03">3 Nov 2026</time></td>
+                  <td>Tuition (2nd installment)</td>
+                  <td>JOST-PAY-0147</td>
+                  <td>&#8358;150,000</td>
+                  <td><a href="#">Download</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <a href="#" class="portal-btn">Make a Payment</a>
+        </section>
+        <!-- Fees ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Library starts here -->
+        <section id="library" class="portal-section library">
+          <div class="portal-section-header">
+            <h2>Library</h2>
+          </div>
+          <form class="library-search" action="#" method="get" role="search">
+            <label for="library-query">Search books &amp; journals</label>
+            <input
+              type="search"
+              id="library-query"
+              name="q"
+              placeholder="Title, author or ISBN"
+            />
+            <button type="submit" class="portal-btn">Search</button>
+          </form>
+          <h3>Borrowed Books</h3>
+          <ul class="borrowed-list">
+            <li>
+              <span class="book-title"
+                >Introduction to Algorithms &ndash; Cormen et al.</span
+              >
+              <span class="book-due"
+                >Return by <time datetime="2026-12-20">20 Dec 2026</time></span
+              >
+            </li>
+            <li>
+              <span class="book-title"
+                >Operating System Concepts &ndash; Silberschatz</span
+              >
+              <span class="book-due"
+                >Return by <time datetime="2027-01-05">5 Jan 2027</time></span
+              >
+            </li>
+          </ul>
+        </section>
+        <!-- Library ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Hostel starts here -->
+        <section id="hostel" class="portal-section hostel">
+          <div class="portal-section-header">
+            <h2>Hostel Accommodation</h2>
+          </div>
+          <dl class="hostel-details">
+            <div>
+              <dt>Hostel</dt>
+              <dd>McCarthy Hall</dd>
+            </div>
+            <div>
+              <dt>Block / Room</dt>
+              <dd>Block B, Room 214</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Allocated</dd>
+            </div>
+          </dl>
+          <a href="#" class="portal-btn portal-btn-outline"
+            >Request Room Change</a
+          >
+        </section>
+        <!-- Hostel ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Complaints starts here -->
+        <section id="complaints" class="portal-section complaints">
+          <div class="portal-section-header">
+            <h2>Complaints &amp; Support</h2>
+          </div>
+          <form class="complaint-form" action="#" method="post">
+            <div class="form-group">
+              <label for="complaint-category">Category</label>
+              <select id="complaint-category" name="category" required>
+                <option value="">-- Select category --</option>
+                <option value="academic">Academic</option>
+                <option value="fees">Fees &amp; Payments</option>
+                <option value="hostel">Hostel</option>
+                <option value="portal">Portal / Technical</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="complaint-subject">Subject</label>
+              <input
+                type="text"
+                id="complaint-subject"
+                name="subject"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="complaint-message">Message</label>
+              <textarea
+                id="complaint-message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="portal-btn">Submit Complaint</button>
+          </form>
+          <h3>My Tickets</h3>
+          <ul class="ticket-list">
+            <li class="ticket resolved">
+              <span class="ticket-subject">Result not showing for CSC 203</span>
+              <span class="ticket-status">Resolved</span>
+            </li>
+          </ul>
+        </section>
+        <!-- Complaints ends here -->
+        <!-- ************** -->
+        <!-- ************** -->
+        <!-- Settings starts here -->
+        <section id="settings" class="portal-section settings">
+          <div class="portal-section-header">
+            <h2>Account Settings</h2>
+          </div>
+          <form class="settings-form" action="#" method="post">
+            <fieldset>
+              <legend>Contact Information</legend>
+              <div class="form-group">
+                <label for="settings-email">Email</label>
+                <input
+                  type="email"
+                  id="settings-email"
+                  name="email"
+                  value="john.doe@jost.edu"
+                />
+              </div>
+              <div class="form-group">
+                <label for="settings-phone">Phone</label>
+                <input
+                  type="tel"
+                  id="settings-phone"
+                  name="phone"
+                  value="+234 800 000 0000"
+                />
+              </div>
+              <div class="form-group">
+                <label for="settings-address">Address</label>
+                <textarea
+                  id="settings-address"
+                  name="address"
+                  rows="2"
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label for="settings-photo">Profile Photo</label>
+                <input
+                  type="file"
+                  id="settings-photo"
+                  name="photo"
+                  accept="image/*"
+                />
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Change Password</legend>
+              <div class="form-group">
+                <label for="current-password">Current Password</label>
+                <input
+                  type="password"
+                  id="current-password"
+                  name="current_password"
+                  autocomplete="current-password"
+                />
+              </div>
+              <div class="form-group">
+                <label for="new-password">New Password</label>
+                <input
+                  type="password"
+                  id="new-password"
+                  name="new_password"
+                  autocomplete="new-password"
+                />
+              </div>
+              <div class="form-group">
+                <label for="confirm-password">Confirm New Password</label>
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="confirm_password"
+                  autocomplete="new-password"
+                />
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Notifications</legend>
+              <label
+                ><input type="checkbox" name="notify_email" checked /> Email
+                notifications</label
+              >
+              <label
+                ><input type="checkbox" name="notify_sms" /> SMS
+                notifications</label
+              >
+            </fieldset>
+            <div class="form-actions">
+              <button type="submit" class="portal-btn">Save Changes</button>
+              <button type="reset" class="portal-btn portal-btn-outline">
+                Cancel
+              </button>
+            </div>
+          </form>
+        </section>
+        <!-- Settings ends here -->
+      </main>
+      <!-- My main section ends here -->
+    </div>
+    <!-- Portal layout ends here -->
+    <!-- ************** -->
+    <!-- ************** -->
+    <!-- ************** -->
+    <!-- Footer starts here -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="./assets/logo.webp" alt="jost-university-logo" />
+        </div>
+        <div class="footer-menu">
+          <ul class="student-utils">
+            <li><h3>Student</h3></li>
+            <li><a href="./student-portal.html">Portal</a></li>
+            <li><a href="#complaints">Complaint</a></li>
+            <li><a href="#fees">Fees</a></li>
+            <li><a href="#">Student Union</a></li>
+          </ul>
+          <ul class="student-resources">
+            <li><h3>Resources</h3></li>
+            <li><a href="#library">Online Library</a></li>
+            <li><a href="#results">Result Checker</a></li>
+            <li><a href="#">Counsel</a></li>
+            <li><a href="#">Campus Wi-Fi</a></li>
+          </ul>
+          <ul class="student-resources">
+            <li><h3>Utilities</h3></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Condition</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <p class="copyright">&copy; JOST University, 2026.</p>
+      </div>
+    </footer>
+    <!-- Footer ends here -->
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
